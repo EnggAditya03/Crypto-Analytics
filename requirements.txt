@@ -1,0 +1,22 @@
+# =============================================================================
+# Crypto Data Pipeline - Dependencies
+# =============================================================================
+# Core pipeline
+requests>=2.31.0
+pandas>=2.1.0
+python-dotenv>=1.0.0
+
+# Database
+# SQLite is built-in to Python — no extra package needed
+
+# Dashboard
+streamlit>=1.30.0
+plotly>=5.18.0
+
+# Orchestration (install separately if using Airflow)
+# apache-airflow>=2.8.0
+
+# Development / Testing
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
